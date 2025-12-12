@@ -1,0 +1,8 @@
+{
+  "name": "ChantierPro",
+  "description": "Application de suivi de chantier pour autocontrôles et gestion des réserves.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
